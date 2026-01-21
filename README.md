@@ -1,16 +1,32 @@
-## Hi there 👋
+## Hi 👋, I'm [Sanjana Pabbathi]
 
-<!--
-**Sanjana-Pabbathi/Sanjana-Pabbathi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I am a student / beginner developer  
+💻 Currently learning [HTML, CSS, SQL, Python, Java, C++]  
+🌱 Interested in Web Development / Software Development  
+🚀 Goal: Become a skilled developer  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+- HTML
+- CSS
+- SQL
+- Java
+- Python
+- C++
+
+---
+
+### 📂 Projects
+- 🔹 Project 1: Analyzing Traffic Flow And Congestion
+- 🔹 Project 2: Heart Disease Prediction
+
+---
+
+### 📫 Contact Me
+- Email: sanjanapabbathi6@gmail.com
+- LinkedIn:https://www.linkedin.com/in/sanjana-pabbathi
+
+---
+
+⭐️ Thank you for visiting my GitHub profile!
