@@ -2,7 +2,7 @@
 
 🎓 I am a student / beginner developer  
 💻 Currently learning [HTML, CSS, SQL, Python, Java, C++]  
-🌱 Interested in Web Development / Software Development  
+🌱 Interested in Software Development  
 🚀 Goal: Become a skilled developer  
 
 ---
